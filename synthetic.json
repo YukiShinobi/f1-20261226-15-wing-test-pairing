@@ -1,0 +1,12 @@
+{
+  "tolerances": {"speed_mm_s": 180, "yaw_mdeg": 100, "ride_um": 120},
+  "baseline": [
+    {"id": "A", "speed_mm_s": 50000, "yaw_mdeg": 100, "ride_um": 35000, "downforce_mn": 1510000},
+    {"id": "B", "speed_mm_s": 50180, "yaw_mdeg": 100, "ride_um": 35000, "downforce_mn": 1520000},
+    {"id": "C", "speed_mm_s": 50000, "yaw_mdeg": -500, "ride_um": 35000, "downforce_mn": 1490000}
+  ],
+  "candidate": [
+    {"id": "X", "speed_mm_s": 50050, "yaw_mdeg": 100, "ride_um": 35000, "downforce_mn": 1530000},
+    {"id": "Y", "speed_mm_s": 49850, "yaw_mdeg": 100, "ride_um": 35000, "downforce_mn": 1514000}
+  ]
+}
